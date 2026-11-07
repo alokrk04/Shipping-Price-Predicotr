@@ -15,12 +15,6 @@ A beginner-friendly machine learning project that predicts shipping costs based 
 ---
 
 
-
----
-
-## Actual Price vs Predicted Price
-
-
 ## Installation
 
 1. Create and activate a virtual environment:
