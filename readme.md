@@ -20,7 +20,6 @@ A beginner-friendly machine learning project that predicts shipping costs based 
 
 ## Actual Price vs Predicted Price
 
-![Graph of Performance](prediction_vs_actual.png)
 
 ## Installation
 
