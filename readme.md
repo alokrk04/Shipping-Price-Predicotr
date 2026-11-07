@@ -14,9 +14,7 @@ A beginner-friendly machine learning project that predicts shipping costs based 
 
 ---
 
-## Demo
 
-![Shipping Cost Estimator Demo](image.png)
 
 ---
 
