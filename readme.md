@@ -26,21 +26,14 @@ A beginner-friendly machine learning project that predicts shipping costs based 
 
 ## Installation
 
-1. Clone this repo:
-
-```bash
-git clone https://github.com/captainaraf/Shipping-Cost-Predictor.git
-cd Shipping-Cost-Predictor
-```
-
-2. Create and activate a virtual environment:
+1. Create and activate a virtual environment:
 
 ```bash
 python -m venv venv
 source venv/bin/activate   # On Windows use: venv\Scripts\activate
 ```
 
-3. Install dependencies:
+2. Install dependencies:
 
 ```bash
 pip install -r requirements.txt
